@@ -1,0 +1,23 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.dll
+*.lib
+*.so
+
+# Visual Studio / VSCode
+.vscode/
+.vs/
+
+# Generated and temporary files
+*.log
+*.tmp
+*.bak
+
+# Resource files
+resources.o
+
+# Misc
+Thumbs.db
+.DS_Store
